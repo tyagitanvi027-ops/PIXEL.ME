@@ -1,0 +1,16 @@
+# Compiled Java files
+*.class
+
+# macOS system files
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+
+# Build output
+out/
+build/
