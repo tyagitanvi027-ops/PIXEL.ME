@@ -30,6 +30,9 @@ The goal was to experiment with image processing, understand pixel manipulation,
 - Customizable Rendering: Experiments with symbol density and character distribution for improved output quality.
 - Text-Based Output: Represents visual information through ASCII characters.
 
+<img width="451" height="1599" alt="image" src="https://github.com/user-attachments/assets/83cc593f-c8ec-4af3-8e2a-b00875189366" />
+
+
 🛠️ Tech Stack
 
 Technology| Purpose
