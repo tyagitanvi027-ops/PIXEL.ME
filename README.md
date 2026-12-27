@@ -19,6 +19,9 @@ The project explores how pixels, brightness levels, and character density can wo
 
 The goal was to experiment with image processing, understand pixel manipulation, and create a visual output that preserves recognizable facial features and image details.
 
+<img width="1024" height="1280" alt="image" src="https://github.com/user-attachments/assets/e13b4fe2-2696-4fc8-9c24-644c7eb2fcb7" />
+
+
 🚀 Features
 
 - Image to ASCII Conversion: Transforms regular images into ASCII character artwork.
