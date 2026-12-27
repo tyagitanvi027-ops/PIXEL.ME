@@ -69,19 +69,6 @@ Run Locally
 
 Make sure to provide the appropriate input image when running the application.
 
-📂 Project Structure
-
-PixelMe/
-│
-├── src/
-│   └── Java source files
-│
-├── assets/
-│   ├── original-photo.jpg
-│   └── ascii-output.png
-│
-├── README.md
-└── .gitignore
 
 📚 What I Learned
 
